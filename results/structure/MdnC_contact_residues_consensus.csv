@@ -1,0 +1,20 @@
+Residue,Copies in contact (of 8),Region,Conservation grade,Relative solvent accessibility,Composition across 71 sequences,Notes
+M181,8,strand,4,44%,"N 28%, Q 23%, K 20%, M 13%, F 6%, H 4%, L 4%",
+V183,8,loop,9,42%,V 100%,
+D192,8,alpha-7 helix,9,35%,D 100%,"salt bridge to Arg17: 6/8 copies by distance, 5/8 by strict geometry"
+N195,8,alpha-7 helix,5,45%,"N 72%, H 23%, D 3%, S 1%, E 1%","H-bond to Arg17: 3/8 copies by distance, 1/8 by strict geometry"
+L196,8,alpha-7 helix,7,12%,"L 80%, M 18%, V 1%",
+G198,8,alpha-7 helix,8,38%,"G 97%, S 3%","backbone H-bond to Phe14, 5/8 copies"
+L199,8,alpha-7 helix,9,6%,L 100%,
+F201,8,alpha-7 helix,5,69%,"F 77%, L 13%, Y 10%",
+C202,8,loop,9,37%,C 100%,
+M204,8,strand,9,20%,M 100%,
+M167,7,loop,9,19%,"M 99%, T 1%",
+V182,7,loop,9,40%,"V 97%, F 3%","backbone H-bond to Ser20, 7/8 copies"
+S186,7,strand,6,28%,"N 66%, S 18%, T 15%",
+F184,6,loop,9,64%,F 100%,
+E180,5,strand,7,47%,"E 92%, Q 4%, D 4%","backbone H-bond to Ser22, 5/8 copies"
+E191,5,alpha-7 helix,4,54%,"E 56%, D 27%, A 10%, N 3%, S 1%, K 1%, Q 1%","salt bridge to Arg17, 2/8 copies"
+T165,4,strand,6,9%,"T 83%, A 13%, V 4%",
+F171,4,loop,9,35%,F 100%,
+F206,4,strand,9,3%,F 100%,

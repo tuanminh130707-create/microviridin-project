@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+
+# Environments
+.venv/
+env/
+
+# Large intermediates — regenerate rather than commit
+*.tar.gz
