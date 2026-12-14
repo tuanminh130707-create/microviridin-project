@@ -17,3 +17,6 @@ env/
 
 # Large intermediates — regenerate rather than commit
 *.tar.gz
+
+# personal LinkedIn voice profile (kept private; lives in Claude Code memory)
+.claude/linkedin/
